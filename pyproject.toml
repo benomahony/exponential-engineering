@@ -10,5 +10,5 @@ dev = [
     "axe-playwright-python>=0.1.8",
     "pytest-playwright>=0.10.0",
     "typos>=1.52.2",
-    "zizmor>=1.32.0",
+    "zizmor>=1.33.1",
 ]
