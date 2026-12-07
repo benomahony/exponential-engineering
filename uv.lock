@@ -10,14 +10,14 @@ sdist = { url = "https://files.pythonhosted.org/packages/33/75/36ee89db39bb3620d
 
 [[package]]
 name = "axe-playwright-python"
-version = "0.1.8"
+version = "0.1.10"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "playwright" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/4c/3a/0ac4e97b92a3f8dc98f7dfb3b68c3e8d3811eda630000ccf4f7654e3498a/axe_playwright_python-0.1.8.tar.gz", hash = "sha256:97de160210fd5ce51e552d21d3b0a1cabb850235942737643ee3b9398de81a47", size = 194644, upload-time = "2026-07-24T20:11:06.699Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/80/40/25c4238341464e8851bce14b6fe97a3f685019dc9f84fa24b74fd5d5ae6e/axe_playwright_python-0.1.10.tar.gz", hash = "sha256:f72b928a98a292e9ca5d21b0838184d1c6f26733e96b5b84e8ac3073a2c2d5e1", size = 224331, upload-time = "2026-11-30T18:06:57.238Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/4c/c6/5fdb6d5d96653927b6a4763a4b7aaa9e468d4a6eda5048b7c2e158d17bc9/axe_playwright_python-0.1.8-py3-none-any.whl", hash = "sha256:fdd263c998388f1a8e67cad02677e612d946248bd44d163be5e8650ea31f95f8", size = 160681, upload-time = "2026-07-24T20:11:05.228Z" },
+    { url = "https://files.pythonhosted.org/packages/9a/6d/8538927e66f3aefeafd2d16c14c81d6a0ba3e9b9d36c0b03f97f9acd8205/axe_playwright_python-0.1.10-py3-none-any.whl", hash = "sha256:be9f860ad03b6568399f42123e798549f28ae771f1d64b0cab274c7f124d31f4", size = 189995, upload-time = "2026-11-30T18:06:55.853Z" },
 ]
 
 [[package]]
@@ -48,7 +48,7 @@ dev = [
 [package.metadata.requires-dev]
 dev = [
     { name = "actionlint-py", specifier = ">=1.7.12.25" },
-    { name = "axe-playwright-python", specifier = ">=0.1.8" },
+    { name = "axe-playwright-python", specifier = ">=0.1.10" },
     { name = "pytest-playwright", specifier = ">=0.10.0" },
     { name = "typos", specifier = ">=1.52.2" },
     { name = "zizmor", specifier = ">=1.32.0" },
