@@ -20,7 +20,7 @@
     <p class="kicker">turn them into checks that fail the build</p>
     <pre class="grab"><code>curl -fsSL https://raw.githubusercontent.com/benomahony/zanity/main/install.sh | sh
 zanity init
-zanity check . --fail-on warning --strict</code></pre>
+zanity check . --fail-on warning --production</code></pre>
     <p class="kicker">hand every failure straight back to OpenCode</p>
     <pre class="grab"><code>opencode plugin add github:benomahony/overwatch</code></pre>
     <p class="aside">On OpenCode 1 it is <code>opencode plugin github:benomahony/overwatch</code>.</p>

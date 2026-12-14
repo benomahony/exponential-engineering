@@ -20,7 +20,7 @@
     <p class="kicker">turn them into checks that fail the build</p>
     <pre class="grab"><code>curl -fsSL https://raw.githubusercontent.com/benomahony/zanity/main/install.sh | sh
 zanity init
-zanity check . --fail-on warning --strict</code></pre>
+zanity check . --fail-on warning --production</code></pre>
     <p class="kicker">hand every failure straight back to Codex</p>
     <pre class="grab"><code>codex plugin marketplace add benomahony/overwatch
 codex plugin add overwatch@overwatch</code></pre>

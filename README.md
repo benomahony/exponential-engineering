@@ -10,7 +10,7 @@ We practice what we preach: every validator we could find, on its strictest sett
 
 | Validator | Checks | Strictest setting | Run it |
 | --- | --- | --- | --- |
-| [zanity](https://github.com/benomahony/zanity) | Python and workflows | `--strict --fail-on warning` | `zanity check . --fail-on warning --strict` |
+| [zanity](https://github.com/benomahony/zanity) | Python and workflows | `--production --fail-on warning` | `zanity check . --fail-on warning --production` |
 | [axe](https://github.com/dequelabs/axe-core) | accessibility, light and dark, desktop and phone | fails on violations and on anything marked for review, no exclusions | `uv run pytest` |
 | pytest | every correction made to the site, as a deterministic rule | see below | `uv run pytest` |
 | [Nu Html Checker](https://validator.github.io/validator/) | HTML | warnings are errors | `npm run lint:html` |

@@ -21,10 +21,10 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: benomahony/zanity@d2a2ffaef5f0e7b6c6090088e575163e3e8d3fed # v0.1.22
+      - uses: benomahony/zanity@802fe0baf9e1e5f5a4e4fc1b10ed0bdc2365c9c5 # v0.7.39
         with:
-          version: 0.1.22
-          args: check . --fail-on warning --strict
+          version: 0.7.39
+          args: check . --fail-on warning --production
 
   accessibility:
     name: Accessibility (axe)
