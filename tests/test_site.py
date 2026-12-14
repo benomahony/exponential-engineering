@@ -276,6 +276,18 @@ def test_every_card_grows_to_fit_its_content(page: Page, width: int) -> None:
     assert overflowing == [], f"at {width}px these cards spill into the next one: {overflowing}. Let the card grow instead of fixing its height"
 
 
+@pytest.mark.parametrize("width", WIDTHS)
+def test_no_link_spills_out_of_its_column(page: Page, width: int) -> None:
+    page.emulate_media(reduced_motion="reduce")
+    page.set_viewport_size({"width": width, "height": 900})
+    page.goto(SITE.as_uri())
+    page.evaluate("document.fonts.ready.then(() => true)")
+    spilling = page.evaluate("""() => [...document.querySelectorAll('main a')]
+        .filter((link) => link.getBoundingClientRect().right > link.parentElement.getBoundingClientRect().right + 1)
+        .map((link) => `${link.textContent.trim()} ends ${(link.getBoundingClientRect().right - link.parentElement.getBoundingClientRect().right).toFixed(1)}px past its column`)""")
+    assert spilling == [], f"at {width}px these links run past the edge of their text: {spilling}. Let long links break with overflow-wrap: anywhere"
+
+
 def test_the_rules_on_this_page_match_the_test_suite() -> None:
     listed = {attrs["data-test"] for _, attrs in parsed().tags if "data-test" in attrs}
     assert listed, "the practice what we preach card lists no rules: give each <li> a data-test naming its test"
