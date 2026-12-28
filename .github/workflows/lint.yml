@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: benomahony/zanity@802fe0baf9e1e5f5a4e4fc1b10ed0bdc2365c9c5 # v0.7.39
+      - uses: benomahony/zanity@5be0a5bb5ebe1a5a5c86dee777495ac5a517c056 # v0.7.43
         with:
           version: 0.7.39
           args: check . --fail-on warning --production
